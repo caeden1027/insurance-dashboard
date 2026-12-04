@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallgrass Insurance Group · Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+<a class="skip" href="#page">Skip to content</a>
+<header id="topbar">
+  <a class="brand" href="#/" aria-label="Tallgrass Insurance Group, overview">
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 20c0-6 1-10 4-15M12 20c0-5 .5-8 2.5-11.5M17 20c0-4-.5-6.5-2-9M4 20h16"/></svg></span>
+    <span class="word">Tallgrass</span>
+  </a>
+  <div class="search" id="searchbox">
+    <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+    <input id="search" type="text" role="combobox" placeholder="Search offices, producers, signals…" autocomplete="off" spellcheck="false"
+      aria-label="Search offices, producers and signals" aria-autocomplete="list" aria-expanded="false" aria-controls="search-list">
+    <kbd aria-hidden="true">/</kbd>
+    <div id="search-list" class="glass" role="listbox" aria-label="Search results" hidden></div>
+  </div>
+  <div class="top-right">
+    <label class="rangepill" title="Date range for KPIs and tables">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+      <span class="sr">Date range</span>
+      <select id="range">
+        <option value="30">Last 30 days</option>
+        <option value="90">Last 90 days</option>
+        <option value="365">Last 12 months</option>
+        <option value="all">All time (Jan 2025 →)</option>
+      </select>
+    </label>
+    <div class="userchip" id="userchip"></div>
+  </div>
+</header>
+<aside id="sidebar" class="glass">
+  <nav id="nav" aria-label="Pages"></nav>
+  <div class="foot">Fictional demo data</div>
+</aside>
+<main>
+  <div class="pagehead">
+    <div>
+      <nav class="crumb" id="crumb" aria-label="Breadcrumb" hidden></nav>
+      <div class="eyebrow" id="eyebrow"></div>
+      <h1 id="page-title"></h1>
+    </div>
+    <div class="headmeta"><span id="range-label"></span></div>
+  </div>
+  <div id="page" tabindex="-1"></div>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
